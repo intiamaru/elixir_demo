@@ -1,0 +1,4 @@
+2025-09-25 00:10:21.974 -05 [84719] FATAL:  lock file "postmaster.pid" already exists
+2025-09-25 00:10:21.974 -05 [84719] HINT:  Is another postmaster (PID 84709) running in data directory "/usr/local/var/postgresql@15"?
+2025-09-25 00:10:38.831 -05 [84784] FATAL:  lock file "postmaster.pid" already exists
+2025-09-25 00:10:38.831 -05 [84784] HINT:  Is another postmaster (PID 84758) running in data directory "/usr/local/var/postgresql@15"?
